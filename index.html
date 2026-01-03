@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Respect RP | ريسبكت</title>
+    <style>
+        /* التنسيق العام */
+        body {
+            background-color: #0d0221;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* القائمة العلوية */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(0, 0, 0, 0.4);
+            border-bottom: 1px solid #2a125a;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links li {
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 15px;
+            color: #ccc;
+        }
+
+        .nav-links li:hover {
+            color: #a855f7;
+        }
+
+        .logo-img {
+            width: 50px;
+            filter: drop-shadow(0 0 10px #7c3aed);
+        }
+
+        /* واجهة الترحيب */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(13, 2, 33, 0.8), rgba(13, 2, 33, 0.9)), 
+                        url('https://respect.sa/assets/images/header-bg.jpg'); /* خلفية الموقع */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 { font-size: 45px; margin-bottom: 10px; }
+        
+        .btn-login {
+            background-color: #7c3aed;
+            color: white;
+            border: none;
+            padding: 12px 40px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+        /* قسم صناع المحتوى (الجديد) */
+        .content-creators {
+            padding: 60px 8%;
+            text-align: center;
+            background: #09011a;
+        }
+
+        .creators-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .creator-card {
+            background: #160a2e;
+            padding: 25px;
+            border-radius: 15px;
+            width: 160px;
+            transition: 0.4s;
+            border: 1px solid #2a125a;
+            text-align: center;
+        }
+
+        .creator-card:hover {
+            transform: translateY(-10px);
+            border-color: #7c3aed;
+            box-shadow: 0 10px 20px rgba(124, 58, 237, 0.2);
+        }
+
+        .creator-img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            border: 3px solid #7c3aed;
+            margin-bottom: 15px;
+            padding: 3px;
+            object-fit: cover;
+        }
+
+        .creator-name {
+            font-weight: bold;
+            font-size: 18px;
+            display: block;
+        }
+
+        /* قسم القوانين */
+        .laws-container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .accordion-item {
+            background-color: #1a0b38;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: 1px solid #2a125a;
+        }
+
+        .accordion-title {
+            width: 100%;
+            padding: 22px;
+            background: none;
+            border: none;
+            color: white;
+            text-align: right;
+            font-size: 17px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .accordion-content {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: 0.3s ease-out;
+            background-color: #210d44;
+            color: #b9b9b9;
+        }
+
+        .active .accordion-content {
+            max-height: 150px;
+            padding: 20px 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li>الرئيسية</li>
+            <li>صناع المحتوى</li>
+            <li>القوانين</li>
+            <li>المتجر</li>
+        </ul>
+        <img src="https://respect.sa/assets/images/logo.png" class="logo-img">
+    </nav>
+
+    <section class="hero">
+        <h1>Respect | ريسبكت</h1>
+        <p>أفضل تجربة رول بلاي في الشرق الأوسط</p>
+        <button class="btn-login">تسجيل الدخول عبر ديسكورد</button>
+    </section>
+
+    <section class="content-creators">
+        <h2>صناع المحتوى</h2>
+        <div class="creators-grid">
+            <div class="creator-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=S5B" class="creator-img">
+                <span class="creator-name">S5B</span>
+            </div>
+            <div class="creator-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Musab" class="creator-img">
+                <span class="creator-name">xMusabRT</span>
+            </div>
+            <div class="creator-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Fhlwy" class="creator-img">
+                <span class="creator-name">Fhlwy</span>
+            </div>
+            <div class="creator-card">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Drb7h" class="creator-img">
+                <span class="creator-name">Drb7h</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="laws-container">
+        <h2 style="text-align: center;">القوانين الأساسية</h2>
+        <div class="accordion">
+            <div class="accordion-item">
+                <button class="accordion-title">قوانين الحياة الجديدة - NLR <span>+</span></button>
+                <div class="accordion-content">يمنع العودة لموقع الموت أو تذكر تفاصيل ما حدث قبل الموت.</div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-title">الباور جيمنج - PowerGaming <span>+</span></button>
+                <div class="accordion-content">يمنع القيام بأفعال غير واقعية لا يمكن حدوثها في الحقيقة.</div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-title">الخوف على الحياة - NVL <span>+</span></button>
+                <div class="accordion-content">يجب إظهار الخوف إذا كنت تحت تهديد السلاح لضمان واقعية اللعب.</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.querySelectorAll('.accordion-title').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                item.classList.toggle('active');
+                button.querySelector('span').textContent = item.classList.contains('active') ? '-' : '+';
+            });
+        });
+    </script>
+</body>
+</html>
